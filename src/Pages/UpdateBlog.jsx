@@ -18,7 +18,7 @@ const UpdateBlog = () => {
     const fetchBlog = async () => {
       try {
         const res = await get(
-          `https://stack-mind-server.vercel.app/allBlogs/${id}`
+          `https://stackmind-server.onrender.com/allBlogs/${id}`
         );
         setBlog(res.data);
       } catch (err) {
@@ -51,7 +51,7 @@ const UpdateBlog = () => {
 
     try {
       const res = await patch(
-        `https://stack-mind-server.vercel.app/allBlogs/${id}?email=${user?.email}`,
+        `https://stackmind-server.onrender.com/allBlogs/${id}?email=${user?.email}`,
         updatedBlog
       );
       if (res.data.message === 'Blog updated successfully') {

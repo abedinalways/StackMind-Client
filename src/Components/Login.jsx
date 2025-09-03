@@ -30,7 +30,7 @@ const Login = () => {
     sendPasswordResetEmail(auth, email)
       .then(() => {
         toast.success(
-          'we have send you a password reset email. Please check your email'
+          'we have send you password reset email. Please check your email'
         );
       })
       .catch(error => {

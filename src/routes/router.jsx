@@ -27,7 +27,7 @@ const router = createBrowserRouter([
         ),
         loader: async () => {
           const res = await fetch(
-            'https://stack-mind-server.vercel.app/blogs',
+            'https://stackmind-server.onrender.com/blogs',
             {
               credentials: 'include',
             }
@@ -51,7 +51,7 @@ const router = createBrowserRouter([
           <span className="loading loading-ball loading-xs"></span>
         ),
         loader: () =>
-          fetch('https://stack-mind-server.vercel.app/allBlogs', {
+          fetch('https://stackmind-server.onrender.com/allBlogs', {
             credentials: 'include',
           }),
         element: <AllBlogs></AllBlogs>,
@@ -63,7 +63,7 @@ const router = createBrowserRouter([
         ),
         loader: async ({ params }) => {
           const res = await fetch(
-            `https://stack-mind-server.vercel.app/allBlogs/${params.id}`,
+            `https://stackmind-server.onrender.com/allBlogs/${params.id}`,
             {
               credentials: 'include',
             }
@@ -85,7 +85,7 @@ const router = createBrowserRouter([
           <span className="loading loading-ball loading-xs"></span>
         ),
         loader: ({ params }) =>
-          fetch(`https://stack-mind-server.vercel.app/allBlogs/${params.id}`, {
+          fetch(`https://stackmind-server.onrender.com/allBlogs/${params.id}`, {
             credentials: 'include',
           }),
         element: (
@@ -100,7 +100,7 @@ const router = createBrowserRouter([
           <span className="loading loading-ball loading-xs"></span>
         ),
         loader: () =>
-          fetch('https://stack-mind-server.vercel.app/featuredBlogs', {
+          fetch('https://stackmind-server.onrender.com/featuredBlogs', {
             credentials: 'include',
           }),
         element: <FeaturedBlogs></FeaturedBlogs>,

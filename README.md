@@ -1,6 +1,11 @@
 # 🧠 StackMind Web Blog – Client
 
-StackMind is a modern and responsive web blogging platform where users can explore blogs, write and manage their own posts, interact with other users, and bookmark content they love. This repository contains the **frontend** codebase built using **React**, styled with **Tailwind CSS** and **DaisyUI**, and powered by modern tools like **TanStack Query**, **Axios**, and **Framer Motion** for an engaging user experience.
+StackMind is a modern and responsive web blogging platform where users can
+explore blogs, write and manage their own posts, interact with other users, and
+bookmark content they love. This repository contains the **frontend** codebase
+built using **React**, styled with **Tailwind CSS** and **DaisyUI**, and powered
+by modern tools like **TanStack Query**, **Axios**, and **Framer Motion** for an
+engaging user experience.
 
 <p align="center">
   <img src="https://github.com/abedinalways/StackMind-Client/blob/main/stackMind_app.png" alt="StackMind Screenshot" />
@@ -10,7 +15,8 @@ StackMind is a modern and responsive web blogging platform where users can explo
 
 ## 🔗 Live Site
 
-🌐 **Live Website:** [https://stackmind-auth.web.app/](https://stackmind-auth.web.app/)
+🌐 **Live Website:**
+[https://stackmind-auth.web.app/](https://stackmind-auth.web.app/)
 
 ---
 
@@ -18,7 +24,8 @@ StackMind is a modern and responsive web blogging platform where users can explo
 
 - ⚛️ **React** – Component-based UI library
 - 🔁 **React Router DOM** – SPA routing
-- 📦 **TanStack Query (React Query)** – Server state management and data fetching
+- 📦 **TanStack Query (React Query)** – Server state management and data
+  fetching
 - 🌐 **Axios** – Promise-based HTTP client
 - 💨 **Tailwind CSS** – Utility-first CSS framework
 - 🎨 **DaisyUI** – Pre-built UI components for Tailwind
@@ -37,7 +44,8 @@ StackMind is a modern and responsive web blogging platform where users can explo
 - ✍️ **Create & Manage Posts** – Add, edit, and delete your own blogs
 - ❤️ **Wishlist System** – Bookmark blogs to your wishlist
 - 💬 **Commenting** – Engage with blog authors and readers
-- 🌈 **Animated UI** – Page transitions and dynamic components using Framer Motion
+- 🌈 **Animated UI** – Page transitions and dynamic components using Framer
+  Motion
 - 📱 **Responsive Design** – Works across all screen sizes
 - 🔔 **Toast Notifications** – Real-time feedback for user actions
 
@@ -85,7 +93,7 @@ cd StackMind-Web-Blog
 npm install
 
 # 4. Create a .env file and add the backend URL
-echo "VITE_API_BASE_URL=https://stack-mind-server.vercel.app" > .env
+echo "VITE_API_BASE_URL=https://stackmind-server.onrender.com" > .env
 
 # 5. Start the development server
 npm run dev
@@ -122,3 +130,4 @@ Sheikh Minhajul Abedin
 
 
 
+```

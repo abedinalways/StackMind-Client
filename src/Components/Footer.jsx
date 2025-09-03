@@ -1,7 +1,5 @@
 import React from 'react';
 import { FaTwitter, FaFacebookF, FaInstagram } from 'react-icons/fa';
-
-
 const Footer = () => {
   return (
     <footer className="bg-red-500 text-white py-8">
@@ -56,7 +54,7 @@ const Footer = () => {
         </div>
         <div className="border-t border-gray-700 pt-4 text-sm">
           <p>
-            &copy; {new Date().getFullYear()} StackMind. All rights reserved.
+            &copy; {new Date().getFullYear()} StackMind.All rights reserved..
           </p>
         </div>
       </div>

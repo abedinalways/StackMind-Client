@@ -5,7 +5,7 @@ import { useNavigate } from 'react-router';
 import { AuthContext } from '../Context/AuthContext';
 
 const api = axios.create({
-  baseURL: 'https://stack-mind-server.vercel.app',
+  baseURL: 'https://stackmind-server.onrender.com',
   withCredentials: true,
   timeout: 500000,
 });

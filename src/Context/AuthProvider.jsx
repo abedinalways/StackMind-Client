@@ -13,7 +13,7 @@ import axios from 'axios';
 import toast from 'react-hot-toast';
 
 const api = axios.create({
-  baseURL: 'https://stack-mind-server.vercel.app',
+  baseURL: 'https://stackmind-server.onrender.com',
   withCredentials: true,
 });
 

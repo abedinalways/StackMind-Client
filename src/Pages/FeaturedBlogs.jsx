@@ -23,7 +23,7 @@ const FeaturedBlogs = () => {
     queryFn: async () => {
       try {
         const res = await axios.get(
-          'https://stack-mind-server.vercel.app/featuredBlogs'
+          'https://stackmind-server.onrender.com/featuredBlogs'
         );
         return res.data;
       } catch (err) {

@@ -6,7 +6,7 @@ const StarPerson = () => {
   const [person, setPerson] = useState(null);
   useEffect(() => {
     axios
-      .get('https://stack-mind-server.vercel.app/api/starPerson')
+      .get('https://stackmind-server.onrender.com/api/starPerson')
       .then(res => {
         setPerson(res.data);
       });
